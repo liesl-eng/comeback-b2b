@@ -41,9 +41,9 @@ const About = () => {
                 <div className="mx-auto mb-3 md:mb-4 flex h-10 w-10 md:h-12 md:w-12 items-center justify-center rounded-full bg-accent/10">
                   <Building2 className="h-5 w-5 md:h-6 md:w-6 text-accent" />
                 </div>
-                <h3 className="mb-2 text-lg md:text-xl font-bold">B2B buyers</h3>
+                <h3 className="mb-2 text-lg md:text-xl font-bold">B2B Buyers</h3>
                 <p className="text-sm md:text-base text-muted-foreground">
-                  Access to procurement-grade home goods without unnecessary overhead.
+                  Access high-quality excess home goods with procurement-grade sourcing and fulfillment.
                 </p>
               </CardContent>
             </Card>
@@ -55,7 +55,7 @@ const About = () => {
                 </div>
                 <h3 className="mb-2 text-lg md:text-xl font-bold">Brands</h3>
                 <p className="text-sm md:text-base text-muted-foreground">
-                  Incremental revenue from surplus and returns, while clearing non-core inventory from balance sheets without channel conflict.
+                  Generate incremental revenue from non-core inventory while clearing warehouse space without disrupting existing channels.
                 </p>
               </CardContent>
             </Card>
@@ -67,7 +67,7 @@ const About = () => {
                 </div>
                 <h3 className="mb-2 text-lg md:text-xl font-bold">3PLs</h3>
                 <p className="text-sm md:text-base text-muted-foreground">
-                  Automated redeployment of stranded inventory, improving warehouse utilization.
+                  Automate the redeployment of stranded inventory, improving warehouse utilization and freeing capacity for higher-value SKUs.
                 </p>
               </CardContent>
             </Card>

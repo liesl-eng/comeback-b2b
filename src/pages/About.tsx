@@ -28,21 +28,10 @@ const About = () => {
 
           <div className="space-y-4 md:space-y-6 mb-8 md:mb-12 text-base md:text-lg text-muted-foreground">
             <p>
-              We connect serious buyers with name-brand home goods that didn't make it to retail — not because something's wrong with them, but because that's how supply chains work.
+              Comeback Goods was built on deep experience in e-commerce and logistics.
             </p>
             <p>
-              Overstock happens. Closeouts happen. A warehouse run of rugs with a minor weave variation gets pulled from a brand's catalog. That inventory doesn't disappear — it comes to us.
-            </p>
-          </div>
-
-          <h2 className="text-xl md:text-2xl font-semibold mb-4 md:mb-6">What we do differently</h2>
-
-          <div className="space-y-4 md:space-y-6 mb-8 md:mb-12 text-base md:text-lg text-muted-foreground">
-            <p>
-              Comeback Goods was founded by a team who came up through e-commerce and logistics - so we're able to plug directly into brand warehouses and authorized suppliers. That means consistent sourcing, real documentation, and no mystery about where the inventory came from.
-            </p>
-            <p>
-              Every item is inspected and condition-graded before it reaches your quote. You know exactly what you're getting — and so do your customers.
+              We work directly with brand warehouses to extend the life of quality inventory that sits outside traditional retail channels, creating new, commercially viable pathways for reuse.
             </p>
           </div>
 

@@ -21,6 +21,7 @@ export type Database = {
           redeemed_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           code: string
           id?: string
@@ -46,6 +47,7 @@ export type Database = {
           used_at: string | null
           used_by_user_id: string | null
         }
+        ComputedFields: never
         Insert: {
           assigned_to_email?: string | null
           code: string
@@ -81,6 +83,7 @@ export type Database = {
           unit_msrp: number
           unit_price: number
         }
+        ComputedFields: never
         Insert: {
           brand?: string | null
           created_at?: string
@@ -132,6 +135,7 @@ export type Database = {
           total_savings: number
           user_id: string | null
         }
+        ComputedFields: never
         Insert: {
           company_name: string
           contact_name: string
@@ -177,6 +181,7 @@ export type Database = {
           product_name: string
           product_sku: string
         }
+        ComputedFields: never
         Insert: {
           category_name?: string | null
           created_at?: string
@@ -205,6 +210,7 @@ export type Database = {
           pallet_id: string
           total_cost: number
         }
+        ComputedFields: never
         Insert: {
           brand: string
           pallet_id: string
@@ -236,6 +242,7 @@ export type Database = {
           unchanged_count: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           applied_at?: string | null
           applied_by?: string | null
@@ -294,6 +301,7 @@ export type Database = {
           source_last_updated: string | null
           units_available: number
         }
+        ComputedFields: never
         Insert: {
           brand: string
           category?: string | null
@@ -360,6 +368,7 @@ export type Database = {
           units_available: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           brand: string
           category?: string | null
@@ -403,6 +412,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -429,12 +439,13 @@ export type Database = {
           total_cost: number | null
           total_msrp: number | null
         }
+        ComputedFields: never
         Relationships: []
       }
     }
     Functions: {
       admin_list_code_redemptions: {
-        Args: never
+        Args: Record<PropertyKey, never>
         Returns: {
           code: string
           email: string
@@ -450,7 +461,10 @@ export type Database = {
         Returns: boolean
       }
       is_approved: { Args: { _user_id: string }; Returns: boolean }
-      last_inventory_refreshed_at: { Args: never; Returns: string }
+      last_inventory_refreshed_at: {
+        Args: Record<PropertyKey, never>
+        Returns: string
+      }
       redeem_access_code: { Args: { _code: string }; Returns: boolean }
       verify_access_code: { Args: { _code: string }; Returns: boolean }
     }

@@ -1,8 +1,7 @@
 import Navbar from "@/components/Navbar";
 import { useCart } from "@/contexts/CartContext";
 import { Button } from "@/components/ui/button";
-import { Card, CardContent } from "@/components/ui/card";
-import { ArrowLeft, TrendingDown, BadgeCheck, Leaf, Mail } from "lucide-react";
+import { ArrowLeft } from "lucide-react";
 import { useNavigate } from "react-router-dom";
 
 const About = () => {
@@ -12,7 +11,7 @@ const About = () => {
   return (
     <div className="min-h-screen bg-background">
       <Navbar cartItemCount={totalItems} />
-      
+
       <main className="container mx-auto px-4 py-8 md:py-12">
         <Button
           variant="ghost"
@@ -26,71 +25,13 @@ const About = () => {
         <div className="max-w-3xl mx-auto">
           <h1 className="text-2xl md:text-4xl font-bold mb-6 md:mb-8">About <span className="text-accent">Comeback Goods</span></h1>
 
-          <div className="space-y-4 md:space-y-6 mb-8 md:mb-12 text-base md:text-lg text-muted-foreground">
+          <div className="space-y-4 md:space-y-6 text-base md:text-lg text-muted-foreground">
             <p>
               Comeback Goods was built on deep experience in e-commerce and logistics.
             </p>
             <p>
               We work directly with brand warehouses to extend the life of quality inventory that sits outside traditional retail channels, creating new, commercially viable pathways for reuse.
             </p>
-          </div>
-
-          {/* Benefits Section */}
-          <div className="grid sm:grid-cols-2 md:grid-cols-3 gap-4 md:gap-6 mb-8 md:mb-12">
-            <Card className="border-none shadow-card">
-              <CardContent className="p-4 md:p-6 text-center">
-                <div className="mx-auto mb-3 md:mb-4 flex h-10 w-10 md:h-12 md:w-12 items-center justify-center rounded-full bg-accent/10">
-                  <BadgeCheck className="h-5 w-5 md:h-6 md:w-6 text-accent" />
-                </div>
-                <h3 className="mb-2 text-lg md:text-xl font-bold">Curated, Top-Notch Home Goods</h3>
-                <p className="text-sm md:text-base text-muted-foreground">
-                  Verified and ready-to-ship direct from brand warehouses
-                </p>
-              </CardContent>
-            </Card>
-
-            <Card className="border-none shadow-card">
-              <CardContent className="p-4 md:p-6 text-center">
-                <div className="mx-auto mb-3 md:mb-4 flex h-10 w-10 md:h-12 md:w-12 items-center justify-center rounded-full bg-success/10">
-                  <TrendingDown className="h-5 w-5 md:h-6 md:w-6 text-success" />
-                </div>
-                <h3 className="mb-2 text-lg md:text-xl font-bold">Less-Than-Wholesale Pricing</h3>
-                <p className="text-sm md:text-base text-muted-foreground">
-                  Save up to 90% off retail
-                </p>
-              </CardContent>
-            </Card>
-
-            <Card className="border-none shadow-card sm:col-span-2 md:col-span-1">
-              <CardContent className="p-4 md:p-6 text-center">
-                <div className="mx-auto mb-3 md:mb-4 flex h-10 w-10 md:h-12 md:w-12 items-center justify-center rounded-full bg-primary/10">
-                  <Leaf className="h-5 w-5 md:h-6 md:w-6 text-primary" />
-                </div>
-                <h3 className="mb-2 text-lg md:text-xl font-bold">Sustainable Sourcing</h3>
-                <p className="text-sm md:text-base text-muted-foreground">
-                  Furnish responsibly while lowering costs
-                </p>
-              </CardContent>
-            </Card>
-          </div>
-
-          {/* Contact Us Section */}
-          <div className="mb-8 md:mb-12 text-center">
-            <h2 className="text-xl md:text-2xl font-semibold mb-4">Contact Us</h2>
-            <p className="text-muted-foreground mb-4">Have questions? We love email.</p>
-            <a 
-              href="mailto:hello@comebackgoods.com" 
-              className="inline-flex items-center gap-2 text-accent hover:underline font-medium"
-            >
-              <Mail className="h-5 w-5" />
-              hello@comebackgoods.com
-            </a>
-          </div>
-
-          <div className="text-center">
-            <Button variant="accent" size="lg" onClick={() => navigate("/products")}>
-              Browse Products
-            </Button>
           </div>
         </div>
       </main>

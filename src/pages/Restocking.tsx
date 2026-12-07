@@ -24,14 +24,17 @@ const Restocking = () => {
         <ArrowRight className="w-6 h-6 md:w-9 md:h-9 shrink-0" strokeWidth={2.5} />
       </a>
 
-      <div className="flex-1 flex flex-col items-center justify-center px-6 py-16">
+      <div className="px-6 pt-6 md:pt-8 flex justify-center">
         <Link
           to="/about"
-          className="mb-8 md:mb-10 text-base md:text-lg font-semibold text-foreground underline underline-offset-4 hover:text-accent transition-colors"
+          className="inline-flex items-center gap-2 md:gap-3 text-2xl md:text-4xl font-bold text-foreground underline decoration-2 underline-offset-8 hover:text-accent transition-colors"
         >
           About Us
+          <ArrowRight className="w-6 h-6 md:w-8 md:h-8 shrink-0" strokeWidth={2.5} />
         </Link>
+      </div>
 
+      <div className="flex-1 flex flex-col items-center justify-center px-6 py-16">
         <img
           src={comebackLogo}
           alt="Comeback Goods"

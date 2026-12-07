@@ -28,7 +28,7 @@ const About = () => {
 
           <div className="space-y-4 md:space-y-6 mb-8 md:mb-12 text-base md:text-lg text-muted-foreground">
             <p>
-              Comeback Goods was built by a team with deep roots in e-commerce and logistics. We work directly with brands and their warehouses - extending the life of their quality inventory beyond traditional channels while creating new, commercially viable pathways for reuse.
+              Comeback Goods was built by a team with deep roots in e-commerce and logistics. We work directly with brands and their warehouses - extending the life of quality products beyond traditional channels while creating new, commercially viable pathways for reuse.
             </p>
           </div>
 

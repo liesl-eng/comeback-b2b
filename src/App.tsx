@@ -107,6 +107,7 @@ const App = () => {
                     return (
                       <Routes>
                         {adminRoutes}
+                        <Route path="/about" element={<About />} />
                         <Route path="*" element={<Restocking />} />
                       </Routes>
                     );

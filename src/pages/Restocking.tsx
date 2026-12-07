@@ -1,4 +1,5 @@
 import { Helmet } from "react-helmet-async";
+import { Link } from "react-router-dom";
 import { ArrowRight, Package } from "lucide-react";
 import comebackLogo from "@/assets/comeback-goods-logo.png";
 
@@ -44,6 +45,13 @@ const Restocking = () => {
         >
           hello@comebackgoods.com
         </a>
+
+        <Link
+          to="/about"
+          className="mt-6 text-sm md:text-base text-muted-foreground hover:text-foreground transition-colors underline underline-offset-4"
+        >
+          About Us
+        </Link>
       </div>
     </div>
   );

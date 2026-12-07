@@ -1,7 +1,8 @@
 import Navbar from "@/components/Navbar";
 import { useCart } from "@/contexts/CartContext";
 import { Button } from "@/components/ui/button";
-import { ArrowLeft } from "lucide-react";
+import { Card, CardContent } from "@/components/ui/card";
+import { ArrowLeft, Building2, Tag, Warehouse } from "lucide-react";
 import { useNavigate } from "react-router-dom";
 
 const About = () => {
@@ -25,13 +26,51 @@ const About = () => {
         <div className="max-w-3xl mx-auto">
           <h1 className="text-2xl md:text-4xl font-bold mb-6 md:mb-8">About <span className="text-accent">Comeback Goods</span></h1>
 
-          <div className="space-y-4 md:space-y-6 text-base md:text-lg text-muted-foreground">
+          <div className="space-y-4 md:space-y-6 mb-8 md:mb-12 text-base md:text-lg text-muted-foreground">
             <p>
               Comeback Goods was built on deep experience in e-commerce and logistics.
             </p>
             <p>
               We work directly with brand warehouses to extend the life of quality inventory that sits outside traditional retail channels, creating new, commercially viable pathways for reuse.
             </p>
+          </div>
+
+          <div className="grid sm:grid-cols-2 md:grid-cols-3 gap-4 md:gap-6">
+            <Card className="border-none shadow-card">
+              <CardContent className="p-4 md:p-6 text-center">
+                <div className="mx-auto mb-3 md:mb-4 flex h-10 w-10 md:h-12 md:w-12 items-center justify-center rounded-full bg-accent/10">
+                  <Building2 className="h-5 w-5 md:h-6 md:w-6 text-accent" />
+                </div>
+                <h3 className="mb-2 text-lg md:text-xl font-bold">B2B buyers</h3>
+                <p className="text-sm md:text-base text-muted-foreground">
+                  Access to procurement-grade home goods without unnecessary overhead.
+                </p>
+              </CardContent>
+            </Card>
+
+            <Card className="border-none shadow-card">
+              <CardContent className="p-4 md:p-6 text-center">
+                <div className="mx-auto mb-3 md:mb-4 flex h-10 w-10 md:h-12 md:w-12 items-center justify-center rounded-full bg-success/10">
+                  <Tag className="h-5 w-5 md:h-6 md:w-6 text-success" />
+                </div>
+                <h3 className="mb-2 text-lg md:text-xl font-bold">Brands</h3>
+                <p className="text-sm md:text-base text-muted-foreground">
+                  Incremental revenue from surplus and returns, while clearing non-core inventory from balance sheets without channel conflict.
+                </p>
+              </CardContent>
+            </Card>
+
+            <Card className="border-none shadow-card sm:col-span-2 md:col-span-1">
+              <CardContent className="p-4 md:p-6 text-center">
+                <div className="mx-auto mb-3 md:mb-4 flex h-10 w-10 md:h-12 md:w-12 items-center justify-center rounded-full bg-primary/10">
+                  <Warehouse className="h-5 w-5 md:h-6 md:w-6 text-primary" />
+                </div>
+                <h3 className="mb-2 text-lg md:text-xl font-bold">3PLs</h3>
+                <p className="text-sm md:text-base text-muted-foreground">
+                  Automated redeployment of stranded inventory, improving warehouse utilization.
+                </p>
+              </CardContent>
+            </Card>
           </div>
         </div>
       </main>

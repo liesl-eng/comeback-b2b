@@ -25,6 +25,13 @@ const Restocking = () => {
       </a>
 
       <div className="flex-1 flex flex-col items-center justify-center px-6 py-16">
+        <Link
+          to="/about"
+          className="mb-8 md:mb-10 text-base md:text-lg font-semibold text-foreground underline underline-offset-4 hover:text-accent transition-colors"
+        >
+          About Us
+        </Link>
+
         <img
           src={comebackLogo}
           alt="Comeback Goods"
@@ -46,12 +53,6 @@ const Restocking = () => {
           hello@comebackgoods.com
         </a>
 
-        <Link
-          to="/about"
-          className="mt-6 text-sm md:text-base text-muted-foreground hover:text-foreground transition-colors underline underline-offset-4"
-        >
-          About Us
-        </Link>
       </div>
     </div>
   );

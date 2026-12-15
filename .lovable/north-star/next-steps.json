@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "run_id": "01a27a93-44c4-74a7-b141-a0495cb5fb71",
+  "refreshed_at": "2026-12-15T16:42:00.869724934Z",
+  "nudged_at": "2026-12-15T16:23:07.211Z",
+  "period": "December 8 to December 15, 2026",
+  "window": {
+    "from": "2026-12-08",
+    "to": "2026-12-15",
+    "visits": 404
+  },
+  "reports": [],
+  "steps": [
+    {
+      "id": "reopen-catalog-public-site",
+      "lane": "required",
+      "title": "Show the catalog and order form on your own domain",
+      "status": "open",
+      "why": "All 388 visits from people this week opened only the \"Restocking\" page, where no product can be seen and no order request sent.",
+      "problem": "Trade buyers on your domain can't see furniture or request an order",
+      "cause": "Every page on comebackb2b.com shows only \"Restocking\", so buyers never reach the catalog or the order form.",
+      "kind": "change",
+      "target": {
+        "metric": "Order requests submitted each week",
+        "baseline": 0,
+        "window_days": 14
+      },
+      "cta": "Open the catalog to buyers",
+      "change": "Show the catalog on your domains instead of Restocking, so buyers can send an order request.",
+      "message": "I want trade buyers on my own domain to see the catalog and send order requests again. Right now every page on comebackb2b.com and comebackgoods.com shows only the \"Restocking\" page, so all visits this week saw no product and no order form. Before switching, ask me which products are in stock and whether any pages should stay hidden. Step ID: reopen-catalog-public-site, in .lovable/north-star/next-steps.json.",
+      "journey_step": "Home page",
+      "context": "404 visits in 7 days (Dec 8 to Dec 15), all on comebackb2b.com; 16 of them look automated (a burst on Dec 15 around 13:00 UTC opening contact pages in many languages), leaving 388. 279 visits opened the home page; 26 opened About. The app shows the real site (catalog, categories, order bar) only on hosts outside its public host list or with a preview flag; on the public domains every path but About and the admin pages shows the Restocking page. No order request can be sent from the public domains, so the weekly count is 0 there. The app is live for everyone with four custom domains."
+    },
+    {
+      "id": "restock-email-signup",
+      "lane": "drop-off",
+      "title": "Let buyers leave their email on the Restocking page",
+      "status": "open",
+      "why": "Of 279 visits to the home page, 8 tapped About Us, 6 tapped the Rug Program banner and none tapped the email address.",
+      "problem": "Buyers on the home page can't ask to hear when stock is back",
+      "cause": "The page shows only \"Restocking\" and an email address, so buyers who want furniture have no way to leave their details.",
+      "kind": "feature",
+      "cta": "Add a notify-me email box",
+      "change": "Put an email and company box under \"Restocking\", so buyers hear from you when furniture is in.",
+      "message": "I want trade buyers who land on the \"Restocking\" page to leave their email and company so I can tell them when furniture is back. Of 279 home page visits this week, none tapped the email address shown there. Reuse the email sign-up that the lighting and mirror pages already send. Step ID: restock-email-signup, in .lovable/north-star/next-steps.json.",
+      "journey_step": "Home page",
+      "context": "Counts leave out 16 automated visits. 279 visits opened the home page; 8 tapped About Us, 6 tapped the Rug Program banner, 0 tapped the email link. The app already sends email sign-ups (kind email_capture) to the builder's webhook from the program microsite pages; the Restocking page has no form."
+    },
+    {
+      "id": "faster-home-page",
+      "lane": "speed",
+      "title": "Make the home page load faster on computers",
+      "status": "open",
+      "why": "28 of 57 home page loads on computers took too long to show their main content.",
+      "problem": "Buyers on computers wait for the home page to show",
+      "cause": "The likely cause is that the whole site, admin pages included, loads before the short Restocking page can show.",
+      "kind": "change",
+      "cta": "Speed up the home page",
+      "change": "Load only what the first page needs up front, so buyers see the page right away.",
+      "message": "I want the home page to show faster on computers. 28 of 57 home page loads on computers this week were slow to show their main content. Load only what the first page needs and the rest later. Step ID: faster-home-page, in .lovable/north-star/next-steps.json.",
+      "journey_step": "Home page",
+      "context": "Web vitals, Dec 8 to Dec 15, bot visits left out: on computers the home page's largest content p75 is 6352 ms with 28 of 57 readings poor (rated slow); first content p75 3920 ms with 130 of 263 readings poor. Phones had too few readings to rate. Every page component, admin and CSV import pages included, is imported eagerly in the app's router."
+    },
+    {
+      "id": "count-order-requests",
+      "lane": "measurement",
+      "title": "Count every order request buyers send",
+      "status": "open",
+      "problem": "You can't see how many order requests arrive each week",
+      "cause": "Requests from buyers who are not signed in are only passed on to your email workflow, so the app keeps no count of them.",
+      "kind": "instrumentation",
+      "target": {
+        "metric": "Order requests submitted each week",
+        "window_days": 14
+      },
+      "cta": "Count each order request",
+      "change": "Count a request each time the order form is sent, signed in or not, so you see the weekly total.",
+      "message": "I want to count every order request buyers send, signed in or not, so I can see the weekly total. Today only requests from signed-in buyers are saved in the app; the rest only go to my webhook. Step ID: count-order-requests, in .lovable/north-star/next-steps.json.",
+      "journey_step": "Order request sent",
+      "context": "No named events reach the visit data (none in the last 7 days). The order bar saves an order only when the buyer is signed in, then posts every request to an external webhook. Use the user-app-events-instrumentation skill; count once per successful send."
+    }
+  ]
+}
